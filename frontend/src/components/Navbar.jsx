@@ -39,15 +39,10 @@ const Navbar = () => {
           <Link to="/" className="flex items-center space-x-3 group">
             <div className="relative">
               <div className="absolute inset-0 bg-amber-500/20 blur-xl group-hover:bg-amber-500/30 transition-all duration-300"></div>
-              <img
-                src="https://customer-assets.emergentagent.com/job_8ea3bf1e-bc7c-4e19-a051-30ee481930e5/artifacts/1t6mny5m_logo-2.pdf"
-                alt="Maarif Lighting"
-                className="h-12 w-auto relative z-10"
-                onError={(e) => {
-                  e.target.onerror = null;
-                  e.target.src = 'data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" width="120" height="48" viewBox="0 0 120 48"%3E%3Ctext x="10" y="30" font-family="Arial" font-size="16" font-weight="bold" fill="%23f59e0b"%3EMAARIF%3C/text%3E%3Ctext x="10" y="42" font-family="Arial" font-size="10" fill="%23d1d5db"%3ELIGHTING%3C/text%3E%3C/svg%3E';
-                }}
-              />
+              <div className="relative z-10 flex flex-col">
+                <span className="text-2xl font-bold text-amber-500 tracking-wide">MAARIF</span>
+                <span className="text-xs text-gray-400 tracking-widest">LIGHTING</span>
+              </div>
             </div>
           </Link>
 
